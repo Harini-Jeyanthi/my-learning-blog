@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVA 2026 - Registration</title>
+</head>
+
+<body>
+
+    <h1>TECHNOVA 2026 Registration Form</h1>
+
+    <p>Register yourself and participate in our college tech fest!</p>
+
+    <form>
+
+        <!-- 1. Full Name -->
+        <label for="fullname">Full Name:</label>
+
+        <input type="text"
+               id="fullname"
+               name="fullname"
+               placeholder="Enter your full name"
+               required>
+
+        <br><br>
+
+        <!-- 2. Email -->
+        <label for="email">Email:</label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter your email"
+               required>
+
+        <br><br>
+
+        <!-- 3. Password -->
+        <label for="password">Password:</label>
+
+        <input type="password"
+               id="password"
+               name="password"
+               minlength="8"
+               required>
+
+        <br><br>
+
+        <!-- 4. Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+
+        <input type="date"
+               id="dob"
+               name="dob">
+
+        <br><br>
+
+        <!-- 5. Preferred Time Slot -->
+        <label for="timeslot">Preferred Time Slot:</label>
+
+        <input type="time"
+               id="timeslot"
+               name="timeslot">
+
+        <br><br>
+
+        <!-- 6. Gender -->
+        <p>Gender:</p>
+
+        <input type="radio"
+               id="male"
+               name="gender"
+               value="Male">
+
+        <label for="male">Male</label>
+
+        <input type="radio"
+               id="female"
+               name="gender"
+               value="Female">
+
+        <label for="female">Female</label>
+
+        <input type="radio"
+               id="other"
+               name="gender"
+               value="Other">
+
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- 7. Events -->
+        <p>Events You Want to Join:</p>
+
+        <input type="checkbox"
+               id="coding"
+               name="events"
+               value="Coding">
+
+        <label for="coding">Coding Competition</label>
+
+        <br>
+
+        <input type="checkbox"
+               id="quiz"
+               name="events"
+               value="Quiz">
+
+        <label for="quiz">Technical Quiz</label>
+
+        <br>
+
+        <input type="checkbox"
+               id="robotics"
+               name="events"
+               value="Robotics">
+
+        <label for="robotics">Robotics</label>
+
+        <br>
+
+        <input type="checkbox"
+               id="web"
+               name="events"
+               value="Web Development">
+
+        <label for="web">Web Development</label>
+
+        <br><br>
+
+        <!-- 8. Department -->
+        <label for="department">Department:</label>
+
+        <select id="department" name="department" required>
+
+            <option value="">Choose your department</option>
+            <option value="MCA">MCA</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Commerce">Commerce</option>
+            <option value="Mathematics">Mathematics</option>
+
+        </select>
+
+        <br><br>
+
+        <!-- 9. ID Card -->
+        <label for="idcard">Upload ID Card:</label>
+
+        <input type="file"
+               id="idcard"
+               name="idcard"
+               accept="image/*">
+
+        <br><br>
+
+        <!-- 10. T-shirt Colour -->
+        <label for="colour">T-shirt Colour:</label>
+
+        <input type="color"
+               id="colour"
+               name="colour">
+
+        <br><br>
+
+        <!-- 11. About You -->
+        <label for="about">About You:</label>
+
+        <br>
+
+        <textarea id="about"
+                  name="about"
+                  rows="4"
+                  cols="40"
+                  placeholder="Tell us about yourself"></textarea>
+
+        <br><br>
+
+        <!-- 12. Submit and Reset -->
+        <input type="submit" value="Submit">
+
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <br>
+
+    <a href="index.html">Back to Home</a>
+
+</body>
+</html>
